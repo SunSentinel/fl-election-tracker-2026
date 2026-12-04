@@ -127,11 +127,11 @@
     "party_full": "DEM",
     "office_full": "House District 7",
     "counties": "Orange, Seminole, Volusia",
-    "receipts": 2334663.82,
+    "receipts": 2600979.56,
     "pac_money": 0,
     "loans": 0.0,
-    "disbursements": 2132409.93,
-    "cash_on_hand": 202253.89,
+    "disbursements": 2547721.5,
+    "cash_on_hand": 53258.06,
     "joint_funds": []
   },
   {
@@ -153,11 +153,11 @@
     "party_full": "REP",
     "office_full": "House District 7",
     "counties": "Orange, Seminole, Volusia",
-    "receipts": 818460.2,
+    "receipts": 1012511.02,
     "pac_money": 0,
     "loans": 134000.0,
-    "disbursements": 645454.08,
-    "cash_on_hand": 173006.12,
+    "disbursements": 1001861.63,
+    "cash_on_hand": 10649.39,
     "joint_funds": []
   },
   {
@@ -166,11 +166,11 @@
     "party_full": "REP",
     "office_full": "House District 6",
     "counties": "Flagler, Lake, Marion, Putnam, St. Johns, Volusia",
-    "receipts": 4645044.9,
+    "receipts": 4862931.0,
     "pac_money": 0,
     "loans": 950000.0,
-    "disbursements": 4460456.43,
-    "cash_on_hand": 184588.47,
+    "disbursements": 4532766.08,
+    "cash_on_hand": 330164.92,
     "joint_funds": []
   },
   {
@@ -179,11 +179,11 @@
     "party_full": "REP",
     "office_full": "House District 18",
     "counties": "Osceola, Polk",
-    "receipts": 1026403.99,
+    "receipts": 1067756.25,
     "pac_money": 0,
     "loans": 0.0,
-    "disbursements": 625068.7,
-    "cash_on_hand": 883230.77,
+    "disbursements": 963306.26,
+    "cash_on_hand": 586345.47,
     "joint_funds": []
   },
   {
@@ -253,7 +253,7 @@
   },
   {
     "name": "GRAYSON, ALAN",
-    "id": "H6FL08213",
+    "id": "S2FL00581",
     "party_full": "DEM",
     "office_full": "House District 7",
     "counties": "Orange, Seminole, Volusia",
@@ -270,11 +270,11 @@
     "party_full": "REP",
     "office_full": "House District 9",
     "counties": "Glades, Highlands, Indian River, Okeechobee, Orange, Osceola, Polk",
-    "receipts": 2692713.23,
+    "receipts": 2930944.5,
     "pac_money": 0,
     "loans": 2240000.0,
-    "disbursements": 2243203.48,
-    "cash_on_hand": 449959.75,
+    "disbursements": 2809259.5,
+    "cash_on_hand": 122135.0,
     "joint_funds": []
   },
   {
@@ -296,24 +296,24 @@
     "party_full": "REP",
     "office_full": "House District 8",
     "counties": "Brevard, Orange",
-    "receipts": 2049237.21,
+    "receipts": 2160182.51,
     "pac_money": 0,
     "loans": 0.0,
-    "disbursements": 1825049.83,
-    "cash_on_hand": 482350.21,
+    "disbursements": 2407281.35,
+    "cash_on_hand": 11063.99,
     "joint_funds": []
   },
   {
     "name": "JENKINS, JENNIFER",
-    "id": "H6FL06399",
+    "id": "S6FL00798",
     "party_full": "DEM",
     "office_full": "House District 8",
     "counties": "Brevard, Orange",
-    "receipts": 960174.42,
+    "receipts": 0,
     "pac_money": 0,
-    "loans": 0.0,
-    "disbursements": 807452.37,
-    "cash_on_hand": 152722.05,
+    "loans": 0,
+    "disbursements": 0,
+    "cash_on_hand": 0,
     "joint_funds": []
   },
   {
@@ -374,18 +374,18 @@
     "party_full": "REP",
     "office_full": "U.S. Senate",
     "counties": "Statewide",
-    "receipts": 14511859.9,
+    "receipts": 15518825.84,
     "pac_money": 0,
     "loans": 0.0,
-    "disbursements": 13695977.79,
-    "cash_on_hand": 815882.11,
+    "disbursements": 14873400.99,
+    "cash_on_hand": 645424.85,
     "joint_funds": [
       {
         "name": "MOODY FOR FL SENATE REPUBLICAN NOMINEE FUND 2026",
         "id": "C00895508",
-        "receipts": 12172.06,
-        "disbursements": 11699.06,
-        "cash_on_hand": 473.0,
+        "receipts": 12152.06,
+        "disbursements": 12152.06,
+        "cash_on_hand": 0.0,
         "loans": 0.0
       }
     ]
@@ -483,13 +483,13 @@
   },
   {
     "name": "PERRY, NEELAM",
-    "id": "S6FL00764",
+    "id": "H4FL14109",
     "party_full": "REP",
     "office_full": "U.S. Senate",
     "counties": "Statewide",
     "receipts": 0,
     "pac_money": 0,
-    "loans": 0,
+    "loans": 0.0,
     "disbursements": 0,
     "cash_on_hand": 0,
     "joint_funds": []
@@ -539,11 +539,11 @@
     "party_full": "NPA",
     "office_full": "House District 18",
     "counties": "Osceola, Polk",
-    "receipts": 29703.8,
+    "receipts": 31190.96,
     "pac_money": 0,
     "loans": 0.0,
-    "disbursements": 31220.09,
-    "cash_on_hand": -1516.29,
+    "disbursements": 34945.78,
+    "cash_on_hand": -3754.82,
     "joint_funds": []
   },
   {
@@ -552,11 +552,11 @@
     "party_full": "DEM",
     "office_full": "House District 9",
     "counties": "Glades, Highlands, Indian River, Okeechobee, Orange, Osceola, Polk",
-    "receipts": 3652279.81,
+    "receipts": 4193807.7,
     "pac_money": 0,
     "loans": 0.0,
-    "disbursements": 3416403.68,
-    "cash_on_hand": 249994.67,
+    "disbursements": 4184564.46,
+    "cash_on_hand": 23361.78,
     "joint_funds": []
   },
   {
@@ -578,11 +578,11 @@
     "party_full": "REP",
     "office_full": "House District 11",
     "counties": "Lake, Orange, Sumter",
-    "receipts": 5512075.39,
+    "receipts": 5621733.68,
     "pac_money": 0,
     "loans": 5000000.0,
-    "disbursements": 4652007.69,
-    "cash_on_hand": 860067.7,
+    "disbursements": 5279567.41,
+    "cash_on_hand": 342166.27,
     "joint_funds": []
   },
   {

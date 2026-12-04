@@ -18,11 +18,11 @@
     "party_full": "REP",
     "office_full": "House District 20",
     "counties": "Palm Beach, Broward",
-    "receipts": 100349.66,
+    "receipts": 102191.14,
     "pac_money": 0,
     "loans": 0.0,
-    "disbursements": 83794.93,
-    "cash_on_hand": 16554.73,
+    "disbursements": 102005.35,
+    "cash_on_hand": 185.79,
     "joint_funds": []
   },
   {
@@ -44,11 +44,11 @@
     "party_full": "REP",
     "office_full": "House District 22",
     "counties": "Palm Beach",
-    "receipts": 7357432.7,
+    "receipts": 7789228.86,
     "pac_money": 0,
-    "loans": 6690000.0,
-    "disbursements": 5476245.76,
-    "cash_on_hand": 1881186.94,
+    "loans": 6965000.0,
+    "disbursements": 7751326.48,
+    "cash_on_hand": 37902.38,
     "joint_funds": [
       {
         "name": "CASEY FOR CONGRESS - EMB NOMINEE FUND FL-22",
@@ -87,11 +87,11 @@
     "party_full": "REP",
     "office_full": "House District 24",
     "counties": "Miami-Dade, Broward",
-    "receipts": 313459.03,
+    "receipts": 315909.03,
     "pac_money": 0,
     "loans": 306068.33,
-    "disbursements": 144183.35,
-    "cash_on_hand": 169275.68,
+    "disbursements": 178283.35,
+    "cash_on_hand": 137625.68,
     "joint_funds": []
   },
   {
@@ -161,11 +161,11 @@
     "party_full": "NPA",
     "office_full": "House District 21",
     "counties": "St. Lucie, Martin, Palm Beach",
-    "receipts": 30244.18,
+    "receipts": 30505.57,
     "pac_money": 0,
     "loans": 19994.99,
-    "disbursements": 28859.86,
-    "cash_on_hand": 1384.32,
+    "disbursements": 30157.17,
+    "cash_on_hand": 348.4,
     "joint_funds": []
   },
   {
@@ -174,11 +174,11 @@
     "party_full": "DEM",
     "office_full": "House District 22",
     "counties": "Palm Beach",
-    "receipts": 4619822.46,
+    "receipts": 5335345.55,
     "pac_money": 0,
     "loans": 247000.0,
-    "disbursements": 3884717.23,
-    "cash_on_hand": 735105.23,
+    "disbursements": 5257914.54,
+    "cash_on_hand": 77431.01,
     "joint_funds": []
   },
   {
@@ -213,11 +213,11 @@
     "party_full": "REP",
     "office_full": "House District 26",
     "counties": "Miami-Dade, Collier",
-    "receipts": 2763195.61,
+    "receipts": 2953110.11,
     "pac_money": 0,
     "loans": 0.0,
-    "disbursements": 2906303.14,
-    "cash_on_hand": 1676212.67,
+    "disbursements": 3581952.52,
+    "cash_on_hand": 1190477.79,
     "joint_funds": []
   },
   {
@@ -326,11 +326,11 @@
     "party_full": "DEM",
     "office_full": "House District 24",
     "counties": "Miami-Dade, Broward",
-    "receipts": 1458355.31,
+    "receipts": 1700105.27,
     "pac_money": 0,
     "loans": 0.0,
-    "disbursements": 1031060.76,
-    "cash_on_hand": 427294.55,
+    "disbursements": 1421081.06,
+    "cash_on_hand": 279024.21,
     "joint_funds": []
   },
   {
@@ -352,11 +352,11 @@
     "party_full": "REP",
     "office_full": "House District 28",
     "counties": "Miami-Dade, Monroe",
-    "receipts": 722290.55,
+    "receipts": 791894.3,
     "pac_money": 0,
     "loans": 0.0,
-    "disbursements": 757535.32,
-    "cash_on_hand": 540783.2,
+    "disbursements": 881250.34,
+    "cash_on_hand": 486671.93,
     "joint_funds": []
   },
   {
@@ -387,13 +387,13 @@
   },
   {
     "name": "HAMILTON, MICHAELANGELO",
-    "id": "S6FL00632",
+    "id": "H6FL23105",
     "party_full": "WRI",
     "office_full": "House District 25",
     "counties": "Broward",
     "receipts": 0,
     "pac_money": 0,
-    "loans": 0,
+    "loans": 0.0,
     "disbursements": 0,
     "cash_on_hand": 0,
     "joint_funds": []
@@ -534,11 +534,11 @@
     "party_full": "DEM",
     "office_full": "House District 26",
     "counties": "Miami-Dade, Collier",
-    "receipts": 599526.7,
+    "receipts": 685575.33,
     "pac_money": 0,
-    "loans": 250000.0,
-    "disbursements": 489536.92,
-    "cash_on_hand": 109989.78,
+    "loans": 263437.8,
+    "disbursements": 579005.06,
+    "cash_on_hand": 106570.27,
     "joint_funds": []
   },
   {
@@ -560,11 +560,11 @@
     "party_full": "DEM",
     "office_full": "House District 21",
     "counties": "St. Lucie, Martin, Palm Beach",
-    "receipts": 821778.76,
+    "receipts": 940521.56,
     "pac_money": 0,
     "loans": 150000.0,
-    "disbursements": 770880.38,
-    "cash_on_hand": 50898.38,
+    "disbursements": 939870.41,
+    "cash_on_hand": 651.15,
     "joint_funds": []
   },
   {
@@ -573,11 +573,11 @@
     "party_full": "REP",
     "office_full": "House District 21",
     "counties": "St. Lucie, Martin, Palm Beach",
-    "receipts": 5097731.89,
+    "receipts": 5501670.8,
     "pac_money": 0,
     "loans": 0.0,
-    "disbursements": 4490346.76,
-    "cash_on_hand": 2378762.79,
+    "disbursements": 4905406.6,
+    "cash_on_hand": 2367641.86,
     "joint_funds": []
   },
   {
@@ -660,18 +660,18 @@
     "party_full": "REP",
     "office_full": "U.S. Senate",
     "counties": "Statewide",
-    "receipts": 14511859.9,
+    "receipts": 15518825.84,
     "pac_money": 0,
     "loans": 0.0,
-    "disbursements": 13695977.79,
-    "cash_on_hand": 815882.11,
+    "disbursements": 14873400.99,
+    "cash_on_hand": 645424.85,
     "joint_funds": [
       {
         "name": "MOODY FOR FL SENATE REPUBLICAN NOMINEE FUND 2026",
         "id": "C00895508",
-        "receipts": 12172.06,
-        "disbursements": 11699.06,
-        "cash_on_hand": 473.0,
+        "receipts": 12152.06,
+        "disbursements": 12152.06,
+        "cash_on_hand": 0.0,
         "loans": 0.0
       }
     ]
@@ -695,11 +695,11 @@
     "party_full": "DEM",
     "office_full": "House District 25",
     "counties": "Broward",
-    "receipts": 5710776.47,
+    "receipts": 6566546.62,
     "pac_money": 0,
     "loans": 0.0,
-    "disbursements": 4849990.04,
-    "cash_on_hand": 1210073.13,
+    "disbursements": 6734040.29,
+    "cash_on_hand": 181793.03,
     "joint_funds": []
   },
   {
@@ -730,20 +730,20 @@
   },
   {
     "name": "PERRY, NEELAM",
-    "id": "S6FL00764",
+    "id": "H4FL14109",
     "party_full": "REP",
     "office_full": "U.S. Senate",
     "counties": "Statewide",
     "receipts": 0,
     "pac_money": 0,
-    "loans": 0,
+    "loans": 0.0,
     "disbursements": 0,
     "cash_on_hand": 0,
     "joint_funds": []
   },
   {
     "name": "PIPER, MARK",
-    "id": "H4FL20080",
+    "id": "H4FL23134",
     "party_full": "DEM",
     "office_full": "House District 23",
     "counties": "Palm Beach",
@@ -808,11 +808,11 @@
     "party_full": "REP",
     "office_full": "House District 27",
     "counties": "Miami-Dade",
-    "receipts": 2519401.34,
+    "receipts": 2775300.0,
     "pac_money": 0,
     "loans": 0.0,
-    "disbursements": 2249750.07,
-    "cash_on_hand": 1680478.41,
+    "disbursements": 3882399.11,
+    "cash_on_hand": 303728.03,
     "joint_funds": []
   },
   {
@@ -821,11 +821,11 @@
     "party_full": "REP",
     "office_full": "House District 25",
     "counties": "Broward",
-    "receipts": 3197383.91,
+    "receipts": 3704214.75,
     "pac_money": 0,
     "loans": 724010.0,
-    "disbursements": 2736756.89,
-    "cash_on_hand": 460627.02,
+    "disbursements": 3673071.63,
+    "cash_on_hand": 31143.12,
     "joint_funds": [
       {
         "name": "SCOTT SINGER FOR CONGRESS - EMB NOMINEE FUND FL-25",
@@ -860,9 +860,9 @@
       {
         "name": "CARLA SPALDING FOR CONGRESS",
         "id": "C00727164",
-        "receipts": 5138.21,
-        "disbursements": 14854.64,
-        "cash_on_hand": 17282.65,
+        "receipts": 5208.21,
+        "disbursements": 14919.64,
+        "cash_on_hand": 17287.65,
         "loans": 0.0
       }
     ]
