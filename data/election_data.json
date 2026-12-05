@@ -5,11 +5,11 @@
     "party_full": "REP",
     "office_full": "House District 23",
     "counties": "Palm Beach",
-    "receipts": 201144.96,
+    "receipts": 201692.29,
     "pac_money": 0,
     "loans": 52026.0,
-    "disbursements": 171963.25,
-    "cash_on_hand": 32789.85,
+    "disbursements": 203232.51,
+    "cash_on_hand": 2067.92,
     "joint_funds": []
   },
   {
@@ -62,8 +62,8 @@
         "name": "CASEY FOR CONGRESS-GTM NOMINEE FUND: FL-22",
         "id": "C00954933",
         "receipts": 42545.41,
-        "disbursements": 32570.41,
-        "cash_on_hand": 9975.0,
+        "disbursements": 42545.41,
+        "cash_on_hand": 0.0,
         "loans": 0.0
       }
     ]
@@ -339,11 +339,11 @@
     "party_full": "NPA",
     "office_full": "U.S. Senate",
     "counties": "Statewide",
-    "receipts": 13283.81,
+    "receipts": 13720.44,
     "pac_money": 0,
     "loans": 0.0,
-    "disbursements": 12650.24,
-    "cash_on_hand": 633.57,
+    "disbursements": 12944.98,
+    "cash_on_hand": 775.46,
     "joint_funds": []
   },
   {
@@ -708,11 +708,11 @@
     "party_full": "DEM",
     "office_full": "U.S. Senate",
     "counties": "Statewide",
-    "receipts": 11319380.4,
+    "receipts": 15743082.45,
     "pac_money": 0,
     "loans": 0.0,
-    "disbursements": 8052585.63,
-    "cash_on_hand": 3266794.77,
+    "disbursements": 15512040.04,
+    "cash_on_hand": 228262.41,
     "joint_funds": []
   },
   {
@@ -839,8 +839,8 @@
         "name": "SCOTT SINGER FOR CONGRESS-GTM NOMINEE FUND: FL-25",
         "id": "C00954941",
         "receipts": 38469.36,
-        "disbursements": 32471.86,
-        "cash_on_hand": 5997.5,
+        "disbursements": 38469.36,
+        "cash_on_hand": 0.0,
         "loans": 0.0
       }
     ]
@@ -925,11 +925,11 @@
     "party_full": "DEM",
     "office_full": "House District 20",
     "counties": "Palm Beach, Broward",
-    "receipts": 3707925.05,
+    "receipts": 3790525.16,
     "pac_money": 0,
     "loans": 0.0,
-    "disbursements": 3980663.58,
-    "cash_on_hand": 784570.39,
+    "disbursements": 4223471.82,
+    "cash_on_hand": 624362.26,
     "joint_funds": []
   }
 ]

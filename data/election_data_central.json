@@ -205,11 +205,11 @@
     "party_full": "DEM",
     "office_full": "House District 18",
     "counties": "Osceola, Polk",
-    "receipts": 13784.9,
+    "receipts": 15896.05,
     "pac_money": 0,
     "loans": 0.0,
-    "disbursements": 10755.81,
-    "cash_on_hand": 1576.67,
+    "disbursements": 13643.81,
+    "cash_on_hand": 0.0,
     "joint_funds": []
   },
   {
@@ -422,11 +422,11 @@
     "party_full": "DEM",
     "office_full": "U.S. Senate",
     "counties": "Statewide",
-    "receipts": 11319380.4,
+    "receipts": 15743082.45,
     "pac_money": 0,
     "loans": 0.0,
-    "disbursements": 8052585.63,
-    "cash_on_hand": 3266794.77,
+    "disbursements": 15512040.04,
+    "cash_on_hand": 228262.41,
     "joint_funds": []
   },
   {
@@ -656,11 +656,11 @@
     "party_full": "DEM",
     "office_full": "House District 6",
     "counties": "Flagler, Lake, Marion, Putnam, St. Johns, Volusia",
-    "receipts": 619554.84,
+    "receipts": 734226.99,
     "pac_money": 0,
     "loans": 100.0,
-    "disbursements": 522156.86,
-    "cash_on_hand": 96905.4,
+    "disbursements": 689248.67,
+    "cash_on_hand": 44978.32,
     "joint_funds": []
   }
 ]
