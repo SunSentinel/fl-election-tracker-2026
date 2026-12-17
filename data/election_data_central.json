@@ -483,13 +483,13 @@
   },
   {
     "name": "PERRY, NEELAM",
-    "id": "H4FL14109",
+    "id": "S6FL00772",
     "party_full": "REP",
     "office_full": "U.S. Senate",
     "counties": "Statewide",
     "receipts": 0,
     "pac_money": 0,
-    "loans": 0.0,
+    "loans": 0,
     "disbursements": 0,
     "cash_on_hand": 0,
     "joint_funds": []
@@ -539,11 +539,11 @@
     "party_full": "NPA",
     "office_full": "House District 18",
     "counties": "Osceola, Polk",
-    "receipts": 31190.96,
+    "receipts": 35874.12,
     "pac_money": 0,
     "loans": 0.0,
     "disbursements": 34945.78,
-    "cash_on_hand": -3754.82,
+    "cash_on_hand": 928.34,
     "joint_funds": []
   },
   {
