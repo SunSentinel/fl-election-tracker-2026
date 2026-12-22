@@ -301,7 +301,7 @@
   },
   {
     "name": "FRANZESE, DAN",
-    "id": "H2FL21108",
+    "id": "H6FL22149",
     "party_full": "REP",
     "office_full": "House District 25",
     "counties": "Broward",
@@ -379,13 +379,13 @@
   },
   {
     "name": "HAMILTON, MICHAELANGELO",
-    "id": "H6FL23105",
+    "id": "S6FL00632",
     "party_full": "WRI",
     "office_full": "House District 25",
     "counties": "Broward",
     "receipts": 0,
     "pac_money": 0,
-    "loans": 0.0,
+    "loans": 0,
     "disbursements": 0,
     "cash_on_hand": 0,
     "joint_funds": []
