@@ -214,15 +214,15 @@
   },
   {
     "name": "GILLESPIE, NEIL",
-    "id": "NO_FEC_ID",
+    "id": "S6FL00863",
     "party_full": "NPA",
     "office_full": "U.S. Senate",
     "counties": "Statewide",
-    "receipts": 0,
+    "receipts": 13720.44,
     "pac_money": 0,
-    "loans": 0,
-    "disbursements": 0,
-    "cash_on_hand": 0,
+    "loans": 0.0,
+    "disbursements": 12944.98,
+    "cash_on_hand": 775.46,
     "joint_funds": []
   },
   {
@@ -483,7 +483,7 @@
   },
   {
     "name": "PERRY, NEELAM",
-    "id": "S6FL00772",
+    "id": "S6FL00780",
     "party_full": "REP",
     "office_full": "U.S. Senate",
     "counties": "Statewide",
